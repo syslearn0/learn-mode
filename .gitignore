@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 学習者のローカル状態(プラグイン本体には含めない)
+# プラグイン開発中にこのリポジトリで /learn-on した場合に生成され得る
+.claude/.learning-mode
+.claude/learning-progress.md
+.claude/settings.local.json

@@ -1,0 +1,18 @@
+{
+  "name": "syslearn0",
+  "owner": {
+    "name": "syslearn0"
+  },
+  "description": "syslearn が公開する Claude Code プラグイン集",
+  "plugins": [
+    {
+      "name": "learn-mode",
+      "source": "./",
+      "description": "Claude Code を「代わりに書くエージェント」から「教える先生」へ反転する学習モード。学習者が実装を書き、Claude はレビューと段階ヒントだけを返す。契約制・厳しさプリセット・進捗永続化つき。",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "education",
+      "keywords": ["learning", "education", "teaching", "tutor", "pedagogy", "output-style", "hooks"]
+    }
+  ]
+}
