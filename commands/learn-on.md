@@ -12,7 +12,10 @@ argument-hint: "[strict|balanced|gentle]"
    - 例: `/learn-on gentle` なら `{"preset":"gentle"}`、引数なしなら `{"preset":"balanced"}`。
    - この値が hook の挙動(gentle=確認制 / strict・balanced=ブロック)を決めるので、ここを間違えるとプリセットが効かない。
 
-3. `.claude/learning-progress.md` が **存在しなければ**、このプラグインの `templates/progress.md` を読んで、それを基に作成する。**既に存在する場合は絶対に上書きしない**(学習者の記録が消えるため)。
+3. 学習者のカレントにある `.claude/learning-progress.md` が **存在しなければ**、このプラグイン同梱の
+   `${CLAUDE_PLUGIN_ROOT}/templates/progress.md` を読んで、それを基に**カレントの** `.claude/learning-progress.md` を作成する。
+   **既に存在する場合は絶対に上書きしない**(学習者の記録が消えるため)。
+   ※「読む」テンプレはプラグイン本体(`${CLAUDE_PLUGIN_ROOT}`)、「作る」進捗は学習者のカレント。カレントに `templates/` を探さないこと。
 
 4. `.claude/settings.local.json` の `outputStyle` を `"learn-mode:learn"` に設定する。**既存設定を壊さない手順で**:
    - ファイルが在れば Read → JSON パース → `outputStyle` キーだけ追加/更新 → 書き戻す(他のキーは保持)。
