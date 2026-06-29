@@ -1,7 +1,7 @@
 {
   "name": "learn-mode",
   "description": "Claude Code を「代わりに書くエージェント」から「教える先生」へ反転する学習モード。ユーザーが実装を書き、Claude はレビューと段階ヒントだけを返す。契約制(明示起動)・厳しさプリセット・進捗永続化つき。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "syslearn0" },
   "license": "MIT",
   "homepage": "https://github.com/syslearn0/learn-mode",
